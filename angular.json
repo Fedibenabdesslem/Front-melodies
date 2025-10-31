@@ -16,20 +16,28 @@
             "outputPath": "dist/one-music",
             "index": "src/index.html",
             "browser": "src/main.ts",
-            "polyfills": [
-              "zone.js"
-            ],
+            "polyfills": ["zone.js"],
             "tsConfig": "tsconfig.app.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+              "src/favicon.ico",
+              "src/assets"
             ],
             "styles": [
-              "src/styles.css"
-            ],
-            "scripts": []
+  "src/assets/css/bootstrap.min.css",
+  "src/assets/css/owl.carousel.min.css",
+  "src/assets/css/animate.css",
+  "src/assets/css/font-awesome.min.css",
+  "src/assets/css/one-music-icon.css"
+],
+"scripts": [
+  "src/assets/js/jquery/jquery.min.js",
+  "src/assets/js/bootstrap/popper.min.js",
+  "src/assets/js/bootstrap/bootstrap.min.js",
+  "src/assets/js/owl.carousel.min.js", 
+  "src/assets/js/plugins/wow.min.js",
+  "src/assets/js/one-music.bundle.js",
+  "src/assets/js/active.js"
+]
           },
           "configurations": {
             "production": {
@@ -79,18 +87,31 @@
             ],
             "tsConfig": "tsconfig.spec.json",
             "assets": [
-              {
-                "glob": "**/*",
-                "input": "public"
-              }
+              "src/favicon.ico",
+              "src/assets"
             ],
             "styles": [
-              "src/styles.css"
-            ],
-            "scripts": []
+  "src/assets/css/style.css",
+  "src/assets/css/bootstrap.min.css",
+  "src/assets/css/owl.carousel.min.css",
+  "src/assets/css/animate.css"
+],
+"scripts": [
+  "src/assets/js/jquery/jquery.min.js",
+  "src/assets/js/bootstrap/popper.min.js",
+  "src/assets/js/bootstrap/bootstrap.min.js",
+  "src/assets/js/owl.carousel.min.js",
+  "src/assets/js/plugins/wow.min.js",
+   "src/assets/js/one-music.bundle.js",
+  "src/assets/js/active.js"
+]
+
           }
         }
       }
     }
+  },
+  "cli": {
+    "analytics": false
   }
 }
